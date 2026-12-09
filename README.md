@@ -12,6 +12,7 @@ If only thermal noise is considered, the sensitivity of a PIN photodiode-based r
 
 
 <img width="1126" height="718" alt="image" src="https://github.com/user-attachments/assets/22298a91-302d-41e4-b254-86c9b8ec704e" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bea086e6-d552-4be5-9445-8fa3bb646d58" />
 
 ---
 
